@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.log
+.expo/
+backend/uploads/*
+!backend/uploads/.gitkeep
+# Build do portal e da app web (gerado por `npm run build` ou pelo Dockerfile)
+backend/public/

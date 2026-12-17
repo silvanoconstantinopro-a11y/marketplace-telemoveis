@@ -1,0 +1,25 @@
+# Render Blueprint: um único serviço (API + portal + app web + download do APK) ligado à base de dados Neon.
+# Como usar: envie o projecto para o GitHub → Render › New › Blueprint › escolha o repositório → cole o DATABASE_URL da Neon.
+services:
+  - type: web
+    name: telemoveis
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      # staging = demonstração pública (pagamentos simulados, faixa visível no site e na app).
+      # Para vender a sério: NODE_ENV=production, PAYMENT_MODE=LIVE e SEED_DEMO vazio (ver docs/PAGAMENTOS.md).
+      - { key: NODE_ENV, value: staging }
+      - { key: PAYMENT_MODE, value: SIMULATED }
+      - { key: SEED_DEMO, value: "1" }
+      # Cole o URL "Pooled connection" da Neon (termina em ?sslmode=require).
+      - { key: DATABASE_URL, sync: false }
+      # Gerados automaticamente pelo Render (pode vê-los em Environment).
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: JWT_REFRESH_SECRET, generateValue: true }
+      - { key: ADMIN_PASSWORD, generateValue: true }
+      # Opcional: endereço do APK alojado noutro sítio (ex.: GitHub Releases). Se vazio, usa backend/downloads/*.apk.
+      - { key: APK_URL, sync: false }
+      - { key: SWEEP_SECONDS, value: "600" }

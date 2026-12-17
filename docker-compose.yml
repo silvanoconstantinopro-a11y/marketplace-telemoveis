@@ -1,0 +1,26 @@
+# Demonstração local completa com PostgreSQL próprio:   docker compose up --build
+#   Portal (lojas/admin) e página de download:  http://localhost:4000
+#   App no navegador:                            http://localhost:4000/app/
+#   Contas: loja1@demo.ao / Demo@123 · cliente@demo.ao / Demo@123 · admin@marketplace.ao / Admin@123
+# Para usar a Neon em vez deste PostgreSQL, veja docs/HOSPEDAGEM.md.
+services:
+  db:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: mkt, POSTGRES_PASSWORD: mkt, POSTGRES_DB: marketplace }
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U mkt -d marketplace"], interval: 3s, retries: 20 }
+  app:
+    build: .
+    depends_on: { db: { condition: service_healthy } }
+    environment:
+      NODE_ENV: development          # permite PAYMENT_MODE=SIMULATED (só para demonstração)
+      PORT: 4000
+      DATABASE_URL: postgres://mkt:mkt@db:5432/marketplace
+      JWT_SECRET: dev-segredo-access-local
+      JWT_REFRESH_SECRET: dev-segredo-refresh-local
+      PUBLIC_URL: http://localhost:4000
+      PAYMENT_MODE: SIMULATED
+      SEED_DEMO: "1"
+    ports: ["4000:4000"]
+    volumes: [./backend/downloads:/app/downloads:ro]   # coloque aqui marketplace-telemoveis.apk
+volumes: { dbdata: {} }

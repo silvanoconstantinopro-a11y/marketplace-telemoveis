@@ -1,0 +1,13 @@
+{
+  "name": "marketplace-telemoveis",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Marketplace de Telemóveis – backend + portal web + app web, num só serviço",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build-all.js",
+    "start": "npm --prefix backend start",
+    "db:setup": "npm --prefix backend run migrate && npm --prefix backend run seed:demo",
+    "test": "npm --prefix backend test"
+  }
+}

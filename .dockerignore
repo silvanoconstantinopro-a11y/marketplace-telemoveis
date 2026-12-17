@@ -1,0 +1,12 @@
+**/node_modules
+**/.git
+**/.expo
+**/*.log
+**/.env
+web/dist
+mobile/dist
+backend/public
+backend/uploads/*
+!backend/uploads/.gitkeep
+docs
+*.md

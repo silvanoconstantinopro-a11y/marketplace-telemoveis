@@ -1,0 +1,349 @@
+# Divisão político-administrativa de Angola (Lei n.º 14/24)
+# Formato: "@ Província | Capital", depois uma linha por município: "Município: comuna1, comuna2" (sem comunas = só o nome).
+# VALIDAR contra o Diário da República antes de produção; o administrador pode corrigir no painel.
+@ Bengo | Caxito
+Ambriz: Ambriz, Bela Vista, Tabi
+Barra do Dande
+Bula Atumba: Bula Atumba, Quiage
+Dande: Caxito, Mabubas, Quicabo
+Muxaluando: Muxaluando, Quixico, Cage Mazumbo
+Nambuangongo: Gombe, Canacassala, Zala
+Pango Aluquém: Pango Aluquém, Cazuangongo
+Piri
+Quibaxe: Quibaxe, Paredes, Coxe
+Quicunzo
+Úcua
+Panguila
+@ Benguela | Benguela
+Babaera
+Baía Farta
+Balombo: Balombo, Maca Mombolo
+Benguela
+Biópio
+Bocoio: Bocoio, Cubal do Lumbo, Monte Belo
+Bolonguera
+Caimbambo: Caimbambo, Caiave, Viangombe
+Canhamela
+Capupa
+Catengue
+Catumbela
+Chicuma
+Chila
+Chindumbo
+Chongorói: Chongorói, Camuine
+Cubal
+Dombe Grande
+Egito Praia: Egito Praia, Canjala
+Ganda
+Iambala
+Lobito
+Navegantes
+@ Bié | Cuíto
+Andulo: Andulo, Cassumbe, Chivaúlo
+Belo Horizonte
+Calucinga
+Camacupa: Camacupa, Cuanza, Muinha
+Cambândua
+Catabola: Catabola, Caiuera, Sande
+Chicala
+Chinguar: Chinguar, Cutato, Cangote
+Chipeta: Chipeta, Chiuca
+Chitembo: Chitembo, Cachingues, Malengue
+Cuemba: Cuemba, Munhango, Sachinemuna
+Cuito: Cuito, Cunje
+Cunhinga
+Luando
+Lúbia: Lúbia, Dando
+Mumbué: Mumbué, Mutumbo, Soma Cuanza
+Nharêa: Nharêa, Gamba, Caieie
+Ringoma
+Umpulo
+@ Cabinda | Cabinda
+Belize: Belize, Luali
+Buco Zau
+Cabinda
+Cacongo: Lândana, Dinge
+Liambo
+Massabi
+Miconje
+Necuto: Necuto, Inhuca
+Ngoio
+Tando Zinze: Tando Zinze, Malembo
+@ Cuando | Mavinga
+Cuito Cuanavale: Cuito Cuanavale, Lupire
+Dima: Cunjamba, Cutuile
+Dirico: Dirico, Xamavera
+Luengue
+Luiana
+Mavinga
+Mucusso
+Rivungo
+Xipundo
+@ Cuanza Norte | Ndalatando
+Aldeia Nova: Caculo Cabaça, Luinga
+Ambaca: Camabatela, Máua, Bindo
+Banga: Banga, Cariamba
+Bolongongo
+Cambambe: Dondo, Dange ya Menha, São Pedro da Quilemba
+Cazengo: Ndalatando, Caculo Camuiza
+Cêrca
+Golungo Alto: Golungo Alto, Cambondo, Quilombo quía Puto
+Lucala: Lucala, Quiangombe
+Massangano: Massangano, Zenza do Itombe
+Ngonguembo: Quilombo dos Dembos, Camame, Cavunga
+Quiculungo
+Samba Cajú: Samba Cajú, Samba Lucala
+Tango
+Terreiro: Terreiro, Quiquiemba
+@ Cuanza Sul | Sumbe
+Amboiva
+Boa Entrada
+Calulo: Calulo, Cabuta
+Cassongue: Cassongue, Atóme, Dumbi
+Conda: Conda, Cunjo
+Condé
+Ebo: Ebo, Cassanje
+Gabela: Gabela, Assango
+Gangula
+Gungo
+Lonhe: Lonhe, Cariango
+Munenga
+Mussende: Mussende, Quipaxi
+Pambangala
+Porto Amboím: Porto Amboím, Capolo
+Quenha
+Quibala: Quibala, Dala Cachibo
+Quilenda
+Quirimbo
+Quissongo
+Sanga
+Seles: Seles, Botera
+Sumbe: Sumbe, Quicombo
+Waku Kungo
+@ Cubango | Menongue
+Caiundo: Caiundo, Jamba Cueio
+Calai
+Chinguanja
+Cuangar
+Cuchi
+Cutato: Cutato, Vissati
+Longa: Longa, Baixo Longa
+Mavengue: Mavengue, Maué
+Menongue
+Nancova: Nancova, Rito
+Savate: Savate, Bondo Caíla
+@ Cunene | Ondjiva
+Cafima
+Cahama: Cahama, Otchinjau
+Chiéde
+Chissuata
+Chitado
+Cuanhama: Ondjiva, Môngua
+Curoca
+Cuvelai
+Humbe: Mucope, Humbe
+Mupa
+Namacunde
+Naulila
+Nehone: Nehone, Evale
+Ombadja: Xangongo, Ombala yo Mungu
+@ Huambo | Huambo
+Alto Hama
+Bailundo: Bailundo, Lunge, Luvemba
+Bimbe: Bimbe, Hengue
+Caála
+Cachiungo: Cachiungo, Chinhama
+Chicala Mbave
+Chilata
+Chinjenje: Chinjenje, Chiaca
+Cuima: Cuima, Catata
+Ecunha: Ecunha, Quipeio
+Galanga: Galanga, Cumbira
+Huambo: Huambo, Calima
+Londuimbali: Londuimbali, Ussoque
+Longonjo: Longonjo, Lépi
+Mungo: Mungo, Cambuengo
+Sambo: Sambo, Samboto
+Ucuma: Ucuma, Cacoma, Mundundo
+@ Huíla | Lubango
+Caconda: Caconda, Gungue, Uaba, Cusse
+Cacula: Cacula, Tchicuaqueia
+Caluquembe: Caluquembe, Calepi, Negola
+Capelongo: Capelongo, Mulondo
+Capunda Cavilongo: Capunda Cavilongo, Quihita
+Chibia: Chibia, Jau
+Chicomba: Chicomba, Cutenda
+Chicungo
+Chipindo: Chipindo, Bambi
+Chituto
+Cuvango
+Dongo
+Galangue
+Gambos: Chiange, Chimbemba
+Hoque
+Humpata
+Jamba Mineira: Jamba Mineira, Cassinga
+Lubango: Lubango, Huíla
+Matala
+Palanca
+Quilengues: Quilengues, Impulo, Dinde
+Quipungo
+Viti Vivali
+@ Ícolo e Bengo | Catete
+Bom Jesus
+Cabiri
+Cabo Ledo
+Calumbo
+Catete: Catete, Cassoneca, Caculo Cahango, Caxicane
+Quiçama: Muxima, Quixinge, Demba Chio, Mumbondo
+Sequele: Funda, Quifangondo, Sequele
+@ Luanda | Luanda
+Belas: Barra do Cuanza, Cabolombo, Ramiros
+Cacuaco: Cacuaco, Kikolo
+Camama
+Cazenga: Cazenga, Kima Kieza
+Hoji ya Henda
+Ingombota
+Kilamba: Kilamba, Vila Flôr
+Kilamba Kiaxi: Golfe, Nova Vida
+Maianga
+Mulenvos
+Mussulo
+Rangel
+Samba
+Sambizanga
+Talatona: Benfica, Talatona
+Viana
+@ Lunda Norte | Dundo
+Cafunfo
+Camaxilo
+Cambulo: Nzage, Cachimo
+Canzar: Canzar, Luia
+Capenda Camulemba: Capenda Camulemba, Xinge
+Cassanje Calucala: Cassanje Calucala, Iongo
+Caungula
+Chitato
+Cuango
+Cuilo: Cuilo, Caluango
+Dundo: Dundo, Luachimo
+Lóvua
+Luangue
+Lubalo: Lubalo, Muvuluege
+Lucapa: Lucapa, Camissombo
+Luremo
+Mussungue: Mussungue, Caíta
+Xá Cassau: Xá Cassau, Capaia
+Xá Muteba
+@ Lunda Sul | Saurimo
+Alto Chicapa
+Cacolo
+Cassai-Sul
+Cassengo
+Cazage
+Chiluage
+Dala
+Luma Cassai
+Muangueji
+Muconda
+Muriege
+Saurimo: Saurimo, Mona Quimbundo
+Sombo
+Xassengue: Xassengue, Cucumbi
+@ Malanje | Malanje
+Caculama: Caculama, Caxinga
+Cacuso: Cacuso, Soqueco
+Cahombo: Cahombo, Micanda
+Calandula: Calandula, Cota
+Cambo Suinginge
+Cambundi Catembo: Cambundi Catembo, Dumba Cambango
+Cangandala: Cangandala, Caribo, Culamagia
+Capunda: Capunda, Quimbango, Cunga Palanga
+Cateco Cangola
+Cuale
+Kiwaba Nzoji: Kiwaba Nzoji, Mufuma
+Kunda dya Baze: Kunda dya Baze, Lemba
+Luquembo: Luquembo, Dombo wa Zanga
+Malanje: Malanje, Lombe
+Marimba: Marimba, Mangando
+Massango
+Mbanji ya Ngola: Mbanji ya Ngola, Cabombo
+Milando
+Muquixe
+Ngola Luiji: Ngola Luiji, Cambaxe
+Pungu a Ndongo
+Quela: Quela, Bângalas
+Quêssua
+Quihuhu: Quihuhu, Quinguengue
+Quirima: Quirima, Sautar
+Quitapa
+Xandel: Xandel, Moma
+@ Moxico | Luena
+Alto Cuito
+Camanongue
+Cangamba: Cangombe, Cassamba, Cangamba, Muié
+Cangumbe
+Chiúme
+Léua: Léua, Liangongo
+Lucusse
+Luena: Luena, Cassongo
+Lumbala Nguimbo: Lumbala Nguimbo, Mussuma Mitete, Sessa
+Lutembo: Lutembo, Luvuei
+Lutuai
+Ninda
+@ Moxico Leste | Cazombo
+Caianda
+Cameia
+Cazombo: Cazombo, Lumbala Caquengue
+Lago Dilolo
+Lóvua do Zambeze
+Luacano
+Luau
+Macondo: Macondo, Calunda
+Nana Candundo
+@ Namibe | Moçâmedes
+Bibala: Bibala, Capangombe, Caitou, Lola
+Cacimbas
+Camucuio: Camucuio, Mamué, Chingo
+Iona
+Lucira: Lucira, Bentiaba
+Moçâmedes
+Sacomar
+Tômbwa
+Virei: Virei, Cainde
+@ Uíge | Uíge
+Alto Zaza: Alto Zaza, Cuango Calumbo
+Ambuíla
+Bembe: Bembe, Mabaia
+Bungo
+Cangola: Cangola, Bengo, Caiongo
+Damba: Damba, Petecusso, Camatambo, Lêmboa
+Dange Quitexe: Quitexe, Aldeia Viçosa
+Lucunga
+Maquela do Zombo: Maquela do Zombo, Quibocolo
+Massau: Massau, Macolo
+Milunga: Milunga, Macocola
+Mucaba: Mucaba, Uando Mucaba
+Negage: Negage, Dimuca, Quisseque
+Nova Esperança: Nova Esperança, Buenga-Sul, Cuilo Camboso
+Nsosso
+Puri
+Quimbele: Quimbele, Icoca
+Quipedro
+Sacandica: Sacandica, Cuilo Futa, Béu
+Sanza Pombo: Sanza Pombo, Uamba, Cuilo Pombo, Alfândega
+Songo: Songo, Quivuenga
+Uíge: Uíge, Luanga, Casseche, Cancungo
+Vista Alegre: Vista Alegre, Cambamba
+@ Zaire | Mbanza Kongo
+Cuimba: Cuimba, Buela, Luvaca
+Lufico: Lufico, Mpala
+Luvo
+Mbanza Kongo: Mbanza Kongo, Madimba, Caluca, Quiende
+Nóqui
+Nzeto: Nzeto, Musserra
+Quêlo
+Quibala-Norte
+Quindeje
+Serra de Canda
+Soyo: Soyo, Pedra de Feitiço
+Tomboco: Tomboco, Quinsimba, Quinzau
