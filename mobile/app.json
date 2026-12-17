@@ -6,16 +6,39 @@
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "icon": "./assets/icon.png",
-    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#0f766e" },
-    "ios": { "supportsTablet": false, "bundleIdentifier": "ao.marketplace.telemoveis", "buildNumber": "1" },
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f766e"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ao.marketplace.telemoveis",
+      "buildNumber": "1"
+    },
     "android": {
       "package": "ao.marketplace.telemoveis",
       "versionCode": 1,
-      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#0f766e" }
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f766e"
+      }
     },
-    "web": { "bundler": "metro", "output": "single", "favicon": "./assets/favicon.png" },
-    "experiments": { "baseUrl": "/app" },
-    "plugins": ["expo-secure-store"],
-    "extra": {}
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "baseUrl": "/app"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b84882d9-7220-4329-8b70-effccdbd52bf"
+      }
+    }
   }
 }

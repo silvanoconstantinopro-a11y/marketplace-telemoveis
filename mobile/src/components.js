@@ -256,7 +256,7 @@ export function DemoBanner() {
   return (
     <View style={{ backgroundColor: C.accentSoft, borderRadius: 12, padding: 10, flexDirection: 'row', alignItems: 'center', gap: 8, borderWidth: 1, borderColor: '#fcd34d' }}>
       <Ionicons name="information-circle" size={18} color="#92400e" />
-      <Text style={{ color: '#92400e', fontWeight: '700', flex: 1, fontSize: 13 }}>Modo demonstração – nenhum valor foi cobrado</Text>
+      <Text style={{ color: '#92400e', fontWeight: '700', flex: 1, fontSize: 13 }}>Desenvolvido por Jeovany Pedro</Text>
     </View>
   );
 }

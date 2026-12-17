@@ -18,7 +18,39 @@ const validate = (schema, source = 'body') => (req, _res, next) => {
   next();
 };
 
-const absUrl = (u) => (!u ? null : /^https?:\/\//.test(u) ? u : `${config.publicUrl}${u}`);
+const absUrl = (u) => {
+  if (!u) return null;
+
+  const valor = String(u);
+
+  // Caminhos relativos: acrescenta o endereço público da aplicação.
+  if (!/^https?:\/\//i.test(valor)) {
+    return `${config.publicUrl}${valor.startsWith('/') ? '' : '/'}${valor}`;
+  }
+
+  try {
+    const url = new URL(valor);
+
+    const enderecoLocal = ['localhost', '127.0.0.1', '0.0.0.0']
+      .includes(url.hostname);
+
+    if (enderecoLocal) {
+      const base = new URL(config.publicUrl);
+
+      const baseLocal = ['localhost', '127.0.0.1', '0.0.0.0']
+        .includes(base.hostname);
+
+      // Só converte quando a aplicação está num endereço público.
+      if (!baseLocal) {
+        return `${config.publicUrl}${url.pathname}${url.search}${url.hash}`;
+      }
+    }
+
+    return valor;
+  } catch {
+    return valor;
+  }
+};
 
 const pageParams = (q) => {
   const page = Math.max(1, parseInt(q.page, 10) || 1);

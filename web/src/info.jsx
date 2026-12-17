@@ -26,5 +26,5 @@ export const DemoBar = () => {
     medir(); window.addEventListener('resize', medir);
     return () => { window.removeEventListener('resize', medir); root.style.removeProperty('--bar'); };
   }, [demo]);
-  return demo ? <div ref={ref} className="demo-bar" role="note">Modo demonstração · os pagamentos são simulados e nenhum valor é cobrado</div> : null;
+  return demo ? <div ref={ref} className="demo-bar" role="note">Desenvolvido por  · Jeovany Pedro</div> : null;
 };

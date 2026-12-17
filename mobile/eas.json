@@ -4,11 +4,11 @@
     "preview": {
       "distribution": "internal",
       "android": { "buildType": "apk" },
-      "env": { "EXPO_PUBLIC_API_URL": "https://SUBSTITUA-PELO-SEU-SITE.onrender.com" }
+      "env": { "EXPO_PUBLIC_API_URL": "https://marketplace-telemoveis.onrender.com" }
     },
     "production": {
       "android": { "buildType": "apk" },
-      "env": { "EXPO_PUBLIC_API_URL": "https://SUBSTITUA-PELO-SEU-SITE.onrender.com" }
+      "env": { "EXPO_PUBLIC_API_URL": "https://marketplace-telemoveis.onrender.com" }
     }
   }
 }
